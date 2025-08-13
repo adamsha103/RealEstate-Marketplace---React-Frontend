@@ -1,0 +1,85 @@
+/* Home.css */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px 0;
+  background: linear-gradient(135deg, #6a91f2, #56ccf2);
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.hero-left {
+  max-width: 600px;
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-left p {
+  font-size: 1.25rem;
+  margin-bottom: 32px;
+  opacity: 0.85;
+}
+
+/* Section Title */
+.section-title h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #222;
+  border-bottom: 3px solid #56ccf2;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Listings Grid */
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+/* Add some spacing between sections */
+section.container {
+  margin-bottom: 60px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 16px;
+    text-align: center;
+  }
+  .hero-left {
+    max-width: 100%;
+  }
+  .hero-left h1 {
+    font-size: 2.25rem;
+  }
+  .section-title h2 {
+    font-size: 1.75rem;
+  }
+}

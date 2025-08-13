@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p1",
+    "title": "Modern 3BHK Apartment, Bandra West",
+    "price": 12500000,
+    "beds": 3,
+    "baths": 3,
+    "areaSqFt": 1400,
+    "city": "chennai",
+    "address": "Linking Road",
+    "images": [
+            "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80&auto=format&fit=crop"
+
+    ],
+    "description": "Spacious 3BHK with balcony."
+  },
+  {
+    "id": "p2",
+    "title": "Cozy 2BHK Near Powai Lake",
+    "price": 8500000,
+    "beds": 2,
+    "baths": 2,
+    "areaSqFt": 900,
+    "city": "pondy",
+    "address": "Powai",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80&auto=format&fit=crop"
+    ],
+    "description": "Bright 2BHK with lake views."
+  },
+  {
+    "id": "p3",
+    "title": "Luxury Villa with Garden, Lonavala",
+    "price": 32000000,
+    "beds": 5,
+    "baths": 5,
+    "areaSqFt": 4500,
+    "city": "banglore",
+    "address": "Hilltop Estate",
+    "images": [
+            "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80&auto=format&fit=crop"
+
+    ],
+    "description": "Private villa with large garden."
+  },
+  {
+    "id": "p4",
+    "title": "1BHK Furnished, Andheri East (Rent)",
+    "price": 35000,
+    "beds": 1,
+    "baths": 1,
+    "areaSqFt": 420,
+    "city": "chennai",
+    "address": "Andheri East",
+    "images": [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80&auto=format&fit=crop"
+    ],
+    "description": "Well-kept 1BHK, fully furnished."
+  },
+  {
+    "id": "p5",
+    "title": "Studio Apartment, Koramangala",
+    "price": 28000,
+    "beds": 0,
+    "baths": 1,
+    "areaSqFt": 350,
+    "city": "banglore",
+    "address": "Koramangala",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80&auto=format&fit=crop"
+    ],
+    "description": "Compact studio ideal for single professionals."
+  }
+]

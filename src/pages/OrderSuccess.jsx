@@ -1,0 +1,3 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+export default function OrderSuccess(){ const order=JSON.parse(localStorage.getItem('lastOrder')||'null'); if(!order) return <div className='container'><h2>No recent order</h2></div>; return (<div className='container'><h2>Thank you — Order placed!</h2><p>Order ID: <strong>{order.id}</strong></p><h3>Summary</h3><div>{order.items.map(i=> <div key={i.id} style={{display:'flex',justifyContent:'space-between'}}><div>{i.title} x{i.qty}</div><div>₹{(i.price*(i.qty||1)).toLocaleString()}</div></div>)}</div><p style={{marginTop:12}}>We saved your order locally (demo). <Link to='/'>Back to Home</Link></p></div>) }

@@ -1,0 +1,137 @@
+/* Cart.css */
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 24px;
+  border-bottom: 3px solid #56ccf2;
+  padding-bottom: 8px;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+  padding: 16px;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-item img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.cart-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cart-right > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-right > div:first-child > div {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.price {
+  color: #0077ff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.qty {
+  width: 60px;
+  padding: 6px 8px;
+  font-size: 1rem;
+  border: 1.5px solid #ccc;
+  border-radius: 4px;
+  outline-offset: 2px;
+}
+
+.qty:focus {
+  border-color: #56ccf2;
+  outline: none;
+}
+
+.btn {
+  background-color: #56ccf2;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  margin-left: 12px;
+}
+
+.btn:hover {
+  background-color: #3a9df8;
+}
+
+.cart-right > div:last-child {
+  display: flex;
+  align-items: center;
+}
+
+.cart-right label {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.cart-total {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item img {
+    width: 100%;
+    height: auto;
+  }
+
+  .cart-right > div:first-child {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .btn {
+    margin-left: 0;
+    margin-top: 8px;
+  }
+}
